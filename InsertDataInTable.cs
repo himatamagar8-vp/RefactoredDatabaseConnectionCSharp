@@ -17,9 +17,9 @@ namespace DatabaseConnection
                       VALUES (@username, @email, @passwordHash);",
                     cmd =>
                     {
-                        cmd.Parameters.AddWithValue("@username", "john_doe");
-                        cmd.Parameters.AddWithValue("@email", "john.doe@example.com");
-                        cmd.Parameters.AddWithValue("@passwordHash", "hashed_password");
+                        cmd.Parameters.AddWithValue("@username", "Mamata");
+                        cmd.Parameters.AddWithValue("@email", "mamata@gmail.com");
+                        cmd.Parameters.AddWithValue("@passwordHash", "54321");
                     });
 
                 Console.WriteLine("User inserted.");

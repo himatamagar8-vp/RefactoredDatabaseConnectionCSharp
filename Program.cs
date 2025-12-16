@@ -7,14 +7,17 @@ class Program
     {
         using var connection = DatabaseHelper.GetServerConnection();
         try
-        {
-           ConnectDatabaseCreateTable. ConnectDb();
+{
+          ConnectDatabaseCreateTable.ConnectDb();
             connection.Open();
-            Console.WriteLine("Connected to MySQL server!");
+           Console.WriteLine("Connected to MySQL server!");
         }
         catch (Exception ex)
         {
             Console.WriteLine(ex.Message);
         }
+        ConnectDatabaseCreateTable.ConnectDb();
+        InsertDataInTable.InsertData();
+        ReadWriteData.ReadWrite();          
     }
 }
