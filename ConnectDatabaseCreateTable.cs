@@ -4,6 +4,7 @@ using MySql.Data.MySqlClient;
 namespace DatabaseConnection
 {
     class ConnectDatabaseCreateTable
+    
     {
         public static void ConnectDb()
         {
