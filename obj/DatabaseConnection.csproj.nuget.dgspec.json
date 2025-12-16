@@ -1,30 +1,30 @@
 {
   "format": 1,
   "restore": {
-    "/Users/aparbhandari/Documents/Ambika Curriculum/visual_programming/2082/DatabaseConnectionRefactored/DatabaseConnection/DatabaseConnection.csproj": {}
+    "D:\\VpClone\\RefactoredDatabaseConnectionCSharp\\DatabaseConnection.csproj": {}
   },
   "projects": {
-    "/Users/aparbhandari/Documents/Ambika Curriculum/visual_programming/2082/DatabaseConnectionRefactored/DatabaseConnection/DatabaseConnection.csproj": {
+    "D:\\VpClone\\RefactoredDatabaseConnectionCSharp\\DatabaseConnection.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/Users/aparbhandari/Documents/Ambika Curriculum/visual_programming/2082/DatabaseConnectionRefactored/DatabaseConnection/DatabaseConnection.csproj",
+        "projectUniqueName": "D:\\VpClone\\RefactoredDatabaseConnectionCSharp\\DatabaseConnection.csproj",
         "projectName": "DatabaseConnection",
-        "projectPath": "/Users/aparbhandari/Documents/Ambika Curriculum/visual_programming/2082/DatabaseConnectionRefactored/DatabaseConnection/DatabaseConnection.csproj",
-        "packagesPath": "/Users/aparbhandari/.nuget/packages/",
-        "outputPath": "/Users/aparbhandari/Documents/Ambika Curriculum/visual_programming/2082/DatabaseConnectionRefactored/DatabaseConnection/obj/",
+        "projectPath": "D:\\VpClone\\RefactoredDatabaseConnectionCSharp\\DatabaseConnection.csproj",
+        "packagesPath": "C:\\Users\\Class12\\.nuget\\packages\\",
+        "outputPath": "D:\\VpClone\\RefactoredDatabaseConnectionCSharp\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "/Users/aparbhandari/.nuget/NuGet/NuGet.Config"
+          "C:\\Users\\Class12\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
-          "net7.0"
+          "net8.0"
         ],
         "sources": {
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
-          "net7.0": {
-            "targetAlias": "net7.0",
+          "net8.0": {
+            "targetAlias": "net8.0",
             "projectReferences": {}
           }
         },
@@ -32,11 +32,17 @@
           "warnAsError": [
             "NU1605"
           ]
-        }
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
       },
       "frameworks": {
-        "net7.0": {
-          "targetAlias": "net7.0",
+        "net8.0": {
+          "targetAlias": "net8.0",
           "dependencies": {
             "MySql.Data": {
               "target": "Package",
@@ -59,7 +65,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/7.0.317/RuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.301/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

@@ -7,7 +7,7 @@ namespace DatabaseConnection
     {
         public static void ConnectDb()
         {
-            string databaseName = "ecommerce_db";
+            string databaseName = "MamataVp";
 
             using var connection = DatabaseHelper.GetServerConnection();
             try

@@ -8,6 +8,7 @@ class Program
         using var connection = DatabaseHelper.GetServerConnection();
         try
         {
+           ConnectDatabaseCreateTable. ConnectDb();
             connection.Open();
             Console.WriteLine("Connected to MySQL server!");
         }
